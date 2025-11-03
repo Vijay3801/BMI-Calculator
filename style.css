@@ -1,0 +1,19 @@
+body{
+    background-color: cyan;
+}
+.card{
+    margin: auto;
+    padding: 20px;
+    width: 50%;
+    display: flexbox;
+    align-items: center;
+    text-align: center;
+    border: dotted 3px;
+    border-radius: 14px;
+}
+.guide{
+    margin-top: 30px;
+    display: flexbox;
+    align-items: center;
+    text-align: center;
+}
